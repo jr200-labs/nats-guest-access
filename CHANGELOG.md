@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/jr200-labs/nats-guest-access/compare/v0.1.2...v0.1.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **ci:** sync release configuration with the shared channel ([#15](https://github.com/jr200-labs/nats-guest-access/issues/15)) ([e5d67bd](https://github.com/jr200-labs/nats-guest-access/commit/e5d67bd5cd9a946cdcbbb810255cfb635fd1159e))
+
 ## [0.1.2](https://github.com/jr200-labs/nats-guest-access/compare/v0.1.1...v0.1.2) (2026-10-29)
 
 
